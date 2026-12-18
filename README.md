@@ -1,3 +1,5 @@
+![First Colony](header.png)
+
 # First Colony
 
 Early-stage production (playable). This is an early-stage playable build, so expect rough edges; it is shared as-is from the toybox.

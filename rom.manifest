@@ -1,0 +1,19 @@
+{
+  "title": "First Colony",
+  "sku": "elle.fco",
+  "id": "elle.fco",
+  "profile": "desk",
+  "width": 1180,
+  "height": 820,
+  "debug": false,
+  "port": 43162,
+  "spawn": [
+    "python",
+    "prod\\colony_sys\\server.py"
+  ],
+  "health": "http://127.0.0.1:43162/api/health",
+  "description": "A Mars farm and TerraFab chip fab: grow food, fab chips, ship them to Earth.",
+  "producer_id": "elle",
+  "producer": "ELLE",
+  "producer_chip": "elle"
+}

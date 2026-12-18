@@ -1,0 +1,1156 @@
+[
+ {
+  "file": "farm/fc_tile_mars_ground.png",
+  "w": 128,
+  "h": 72,
+  "anchor": [
+   64,
+   64
+  ]
+ },
+ {
+  "file": "farm/fc_plot_empty.png",
+  "w": 128,
+  "h": 75,
+  "anchor": [
+   64,
+   64
+  ]
+ },
+ {
+  "file": "farm/fc_plot_growing.png",
+  "w": 128,
+  "h": 75,
+  "anchor": [
+   64,
+   64
+  ]
+ },
+ {
+  "file": "farm/fc_plot_ready.png",
+  "w": 128,
+  "h": 95,
+  "anchor": [
+   64,
+   84
+  ]
+ },
+ {
+  "file": "farm/fc_dome_empty.png",
+  "w": 128,
+  "h": 145,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "farm/fc_dome_growing.png",
+  "w": 128,
+  "h": 146,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "farm/fc_dome_ready.png",
+  "w": 128,
+  "h": 146,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "farm/fc_tile_mars_crater.png",
+  "w": 128,
+  "h": 72,
+  "anchor": [
+   64,
+   64
+  ]
+ },
+ {
+  "file": "crops/fc_crop_space_potato_1.png",
+  "w": 128,
+  "h": 126,
+  "anchor": [
+   64,
+   125
+  ]
+ },
+ {
+  "file": "crops/fc_crop_space_potato_2.png",
+  "w": 128,
+  "h": 121,
+  "anchor": [
+   64,
+   120
+  ]
+ },
+ {
+  "file": "crops/fc_crop_space_potato_3.png",
+  "w": 128,
+  "h": 111,
+  "anchor": [
+   64,
+   110
+  ]
+ },
+ {
+  "file": "crops/fc_crop_crater_tomato_1.png",
+  "w": 128,
+  "h": 127,
+  "anchor": [
+   64,
+   126
+  ]
+ },
+ {
+  "file": "crops/fc_crop_crater_tomato_2.png",
+  "w": 128,
+  "h": 117,
+  "anchor": [
+   64,
+   116
+  ]
+ },
+ {
+  "file": "crops/fc_crop_crater_tomato_3.png",
+  "w": 128,
+  "h": 105,
+  "anchor": [
+   64,
+   104
+  ]
+ },
+ {
+  "file": "crops/fc_crop_algae_bloom_1.png",
+  "w": 128,
+  "h": 120,
+  "anchor": [
+   64,
+   119
+  ]
+ },
+ {
+  "file": "crops/fc_crop_algae_bloom_2.png",
+  "w": 128,
+  "h": 111,
+  "anchor": [
+   64,
+   110
+  ]
+ },
+ {
+  "file": "crops/fc_crop_algae_bloom_3.png",
+  "w": 128,
+  "h": 117,
+  "anchor": [
+   64,
+   116
+  ]
+ },
+ {
+  "file": "crops/fc_crop_glow_pumpkin_1.png",
+  "w": 128,
+  "h": 124,
+  "anchor": [
+   64,
+   123
+  ]
+ },
+ {
+  "file": "crops/fc_crop_glow_pumpkin_2.png",
+  "w": 128,
+  "h": 108,
+  "anchor": [
+   64,
+   107
+  ]
+ },
+ {
+  "file": "crops/fc_crop_glow_pumpkin_3.png",
+  "w": 128,
+  "h": 129,
+  "anchor": [
+   64,
+   128
+  ]
+ },
+ {
+  "file": "terrafab/fc_wafer_grey.png",
+  "w": 192,
+  "h": 153,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "terrafab/fc_wafer_blue.png",
+  "w": 192,
+  "h": 154,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "terrafab/fc_wafer_gold.png",
+  "w": 192,
+  "h": 161,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "terrafab/fc_etch_laser.png",
+  "w": 192,
+  "h": 115,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "terrafab/fc_litho_h2o.png",
+  "w": 192,
+  "h": 162,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "terrafab/fc_conveyor_straight.png",
+  "w": 192,
+  "h": 128,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "terrafab/fc_conveyor_corner.png",
+  "w": 192,
+  "h": 110,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "rocket/fc_rocket_idle.png",
+  "w": 256,
+  "h": 425,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "rocket/fc_rocket_loading.png",
+  "w": 256,
+  "h": 414,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "rocket/fc_rocket_launching.png",
+  "w": 256,
+  "h": 440,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "colony/fc_habitat_small.png",
+  "w": 192,
+  "h": 201,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "colony/fc_habitat_large.png",
+  "w": 192,
+  "h": 230,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "colony/fc_solar_array.png",
+  "w": 192,
+  "h": 120,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "colony/fc_rover.png",
+  "w": 192,
+  "h": 167,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "colony/fc_colonist_walk.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_carry.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_water.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "characters/fc_portrait_juno_park.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_portrait_otis_ruiz.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_portrait_priya_vance.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_portrait_bo_achebe.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_grok_talking.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_grok_happy.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_grok_worried.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_groundcontrol_talking.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_groundcontrol_urgent.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_coins.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_food.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_o2.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_power.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_silicon.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_chips.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_colonists.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_xp.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_plow.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_seed.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_harvest.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_etch.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_collect.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_ship.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_habitat.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_icon_locked.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_ui_grok_call_card.png",
+  "w": 512,
+  "h": 309,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_ui_earth_transmission_card.png",
+  "w": 512,
+  "h": 346,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_ui_cargo_panel.png",
+  "w": 512,
+  "h": 90,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_popup_chips.png",
+  "w": 170,
+  "h": 38,
+  "anchor": "center",
+  "note": "or render live text"
+ },
+ {
+  "file": "ui/fc_popup_xp.png",
+  "w": 96,
+  "h": 36,
+  "anchor": "center",
+  "note": "or render live text"
+ },
+ {
+  "file": "ui/fc_popup_coins.png",
+  "w": 174,
+  "h": 38,
+  "anchor": "center",
+  "note": "or render live text"
+ },
+ {
+  "file": "colony/fc_colonist_walk_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_walk_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_walk_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_walk_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_walk_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_walk_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_walk_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_walk_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_walk_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_walk_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_walk_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_walk_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_walk_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_walk_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_walk_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_walk_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_walk_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_walk_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_walk_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_walk_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "rocket/fc_rocket_pad_empty.png",
+  "w": 256,
+  "h": 302,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "terrafab/fc_wafer_pad_empty.png",
+  "w": 192,
+  "h": 154,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "crops/fc_crop_space_potato_withered.png",
+  "w": 128,
+  "h": 139,
+  "anchor": [
+   64,
+   138
+  ]
+ },
+ {
+  "file": "crops/fc_crop_crater_tomato_withered.png",
+  "w": 128,
+  "h": 141,
+  "anchor": [
+   64,
+   140
+  ]
+ },
+ {
+  "file": "crops/fc_crop_algae_bloom_withered.png",
+  "w": 128,
+  "h": 138,
+  "anchor": [
+   64,
+   137
+  ]
+ },
+ {
+  "file": "crops/fc_crop_glow_pumpkin_withered.png",
+  "w": 128,
+  "h": 123,
+  "anchor": [
+   64,
+   122
+  ]
+ },
+ {
+  "file": "ui/fc_tool_feed.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_wafer.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_build.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_farm.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_terrafab.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "ui/fc_tool_rover.png",
+  "w": 64,
+  "h": 64,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_grok_talking_open.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "characters/fc_groundcontrol_talking_open.png",
+  "w": 256,
+  "h": 256,
+  "anchor": "center"
+ },
+ {
+  "file": "rocket/fc_rocket_body_idle.png",
+  "w": 256,
+  "h": 425,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "rocket/fc_rocket_body_loading.png",
+  "w": 256,
+  "h": 414,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "rocket/fc_rocket_flight.png",
+  "w": 256,
+  "h": 537,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "rocket/fc_rocket_smoke.png",
+  "w": 256,
+  "h": 440,
+  "anchor": "bottom-center"
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_carry_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_carry_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_carry_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_carry_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_water_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_water_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_water_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_bo_achebe_water_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_carry_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_carry_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_carry_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_carry_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_water_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_water_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_water_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_juno_park_water_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_carry_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_carry_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_carry_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_carry_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_water_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_water_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_water_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_otis_ruiz_water_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_carry_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_carry_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_carry_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_carry_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_water_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_water_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_water_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_colonist_priya_vance_water_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_optimus_walk_ne.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_optimus_walk_nw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_optimus_walk_se.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ },
+ {
+  "file": "colony/fc_optimus_walk_sw.png",
+  "w": 512,
+  "h": 128,
+  "anchor": "bottom-center",
+  "frames": 4,
+  "frame_w": 128,
+  "frame_h": 128,
+  "fps": 8
+ }
+]

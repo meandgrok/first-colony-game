@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="First Colony">
+<meta name="theme-color" content="#2a1710">
+<title>First Colony</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css?v=11">
+<script src="http://127.0.0.1:43170/skins/dsc-load.js" data-rom="elle.fco" data-pick></script>
+</head>
+<body>
+<header class="dex-shell" data-deck-chrome data-deck-drag data-deck-drag-root data-deck-controls="min,max,close">
+  <span class="dex-shell-spine" aria-hidden="true"></span>
+  <span class="chip dex-shell-chip" data-deck-menu title="elle.fco · Menu">FCO</span>
+  <b class="dex-shell-mark" data-shell-stamp="FIRST COLONY">First Colony</b>
+  <span class="fc-shell-spacer"></span>
+  <span class="dex-shell-tape" aria-hidden="true"></span>
+  <button type="button" id="b-pause" class="dex-shell-pause" hidden aria-label="Pause" title="Pause (P)" aria-pressed="false">
+    <svg class="pause-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+    <svg class="play-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 2.5v11l10-5.5z"/></svg>
+  </button>
+  <div data-deck-window-controls></div>
+</header>
+<div id="stage">
+<canvas id="world" aria-label="Colony map"></canvas>
+
+<header id="topbar">
+  <div class="pill" id="r-coins"><i data-ic="fc_ui_icon_coins"></i><b>0</b></div>
+  <div class="pill" id="r-food"><i data-ic="fc_ui_icon_food"></i><b>0</b><small>food</small></div>
+  <div class="pill meter" id="r-o2"><i data-ic="fc_ui_icon_o2"></i><span><em>O₂ <b>0%</b></em><u><s></s></u></span></div>
+  <div class="pill" id="r-pwr"><i data-ic="fc_ui_icon_power"></i><b>0%</b><small>pwr</small></div>
+  <div class="pill" id="r-si"><i data-ic="fc_ui_icon_silicon"></i><b>0</b><small>Si</small></div>
+  <div class="pill" id="r-chips"><i data-ic="fc_ui_icon_chips"></i><b>0</b><small>chips</small></div>
+  <button class="pill" id="r-crew" type="button"><i data-ic="fc_ui_icon_colonists"></i><b>0/0</b></button>
+  <div class="pill meter xp" id="r-xp"><i data-ic="fc_ui_icon_xp"></i><span><em>LVL <b>1</b></em><u><s></s></u></span></div>
+  <button class="pill" id="b-more" type="button" aria-label="More stats" aria-expanded="false">&#8943;</button>
+  <span id="tb-br" aria-hidden="true"></span>
+  <button class="pill gear" id="b-menu" type="button" aria-label="Menu">☰</button>
+</header>
+
+<div id="goal" hidden><i data-ic="fc_portrait_grok_talking"></i><span></span></div>
+<button id="b-order" type="button" hidden><i data-ic="fc_portrait_ground_control_talking"></i><span>Earth order</span><b></b></button>
+
+<nav id="toolbar">
+  <div id="plaque"><span id="screen-name">FARM</span></div>
+  <div id="tools"></div>
+  <div id="side">
+    <button class="tool big" id="b-build" type="button"><i data-ic="fc_ui_tool_build"></i><span>Build</span></button>
+    <button class="tool big swap" id="b-swap" type="button"><i data-ic="fc_ui_tool_terrafab"></i><span>TerraFab</span></button>
+  </div>
+</nav>
+
+<button id="b-fit" type="button" hidden aria-label="Reset the map view">Reset view</button>
+<div id="movebar" hidden><span id="mv-text"></span><button type="button" class="btn small ok" id="mv-drop" hidden disabled>Drop</button><button type="button" class="btn small no" id="mv-cancel">Done</button></div>
+<div id="toast" hidden></div>
+<div id="veil" hidden></div>
+<section id="card" hidden></section>
+
+<div id="title" hidden data-step="start">
+  <section id="op-start" class="op-start" aria-label="First Colony">
+    <span class="op-mark"><img src="icon-512.png" alt="" width="512" height="512" decoding="async"></span>
+    <div class="op-name">
+      <h1><span>FIRST</span> <span>COLONY</span></h1>
+      <p class="op-sub">Land on Mars. Grow food. Fab chips for Earth.</p>
+      <button type="button" id="op-go" class="op-tap"><span class="op-t-tap">Tap to start</span><span class="op-t-click">Click to start</span></button>
+    </div>
+  </section>
+  <section id="op-body" class="op-body" hidden></section>
+</div>
+
+<div id="paused" hidden>
+  <div class="pause-box">
+    <h2>Paused</h2>
+    <p>The colony is holding still. Crops, crew, storms, and Earth orders wait with you.</p>
+    <button type="button" id="b-resume" class="go">Resume</button>
+  </div>
+</div>
+
+</div>
+<script src="art.js?v=6"></script>
+<script src="game.js?v=14"></script>
+</body>
+</html>

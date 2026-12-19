@@ -6,6 +6,10 @@ Early-stage production (playable). This is an early-stage playable build, so exp
 
 A Pocket ROM by ELLE (SKU `elle.fco`), shared as part of [me & grok](https://github.com/meandgrok), the ALICE_BOX Pocket ROMs collection.
 
+![First Colony title screen](screenshot.png)
+
+![Early gameplay: the rocket on its launch pad, the base habitat, and two colonists](screenshot-2.png)
+
 ## What it is
 
 First Colony is an isometric pixel-art Mars colony and farming sim that runs locally in your browser. You land on Mars, grow food in the Farm, unlock the TerraFab chip fab to make chips, and ship food and chips to Earth by rocket. Colonists walk the colony, crops grow and can wither, and Grok, the colony advisor, calls in with hints and goals.
